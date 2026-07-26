@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: Angleur
+## Notes: A simple bobber scanner addon for fishing
+## Author: skellybones
+## Version: 0.1
+
+Angleur.lua
