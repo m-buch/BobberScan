@@ -168,26 +168,26 @@ end
 local PHASES = {
     offsetPitch = {
         duration = function() return DOWN_OFFSET_TIME end,
-        drive    = function() MoveViewUpStart(1) end,
+        drive    = function() MoveViewUpStart() end,
         next     = "offsetYaw",
     },
     -- Half a sweep sideways
     offsetYaw = {
         duration = function() return currentSweepTime() / 2 end,
-        drive    = function() MoveViewRightStart(1) end,
+        drive    = function() MoveViewRightStart() end,
         next     = "sweep",
     },
     sweep = {
         duration = function() return currentSweepTime() end,
         drive    = function()
-            if movingLeft then MoveViewLeftStart(1)
+            if movingLeft then MoveViewLeftStart()
             else MoveViewRightStart(1) end
         end,
         next = "rowStep",
     },
     rowStep = {
         duration = function() return ROW_STEP_TIME end,
-        drive    = function() MoveViewUpStart(1) end,
+        drive    = function() MoveViewUpStart() end,
         next     = "sweep",
     },
 }
