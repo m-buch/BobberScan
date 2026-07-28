@@ -5,3 +5,5 @@
 ## Version: 0.1
 
 Angleur.lua
+BobberScan.lua
+CamTest.lua
